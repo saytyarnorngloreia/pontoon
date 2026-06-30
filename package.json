@@ -29,11 +29,11 @@
     "pontoon"
   ],
   "devDependencies": {
-    "@babel/core": "^7.25.2",
+    "@babel/core": "^7.29.6",
     "@babel/plugin-transform-runtime": "^7.25.4",
     "@babel/preset-env": "^7.25.4",
     "@babel/preset-react": "^7.24.7",
-    "@babel/runtime": "^7.25.6",
+    "@babel/runtime": "^7.29.7",
     "@eslint/js": "^9.11.1",
     "@fluent/dedent": "^0.5.0",
     "@rollup/plugin-babel": "^6.0.3",
@@ -81,7 +81,7 @@
     "jest-watch-typeahead": "^2.2.1",
     "prettier": "^3.3.3",
     "react-intersection-observer": "^9.4.3",
-    "rollup": "^3.29.5",
+    "rollup": "^3.30.0",
     "rollup-plugin-css-only": "^4.3.0",
     "sinon": "^13.0.2",
     "ts-jest": "^29.0.3",
